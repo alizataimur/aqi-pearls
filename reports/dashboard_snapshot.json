@@ -2,21 +2,21 @@
   "current": {
     "capital": {
       "zone_id": "capital",
-      "time_utc": "2026-12-26T20:00:00+00:00",
-      "aqi_nowcast": 95.0,
-      "category_en": "Moderate",
-      "category_ur": "درمیانہ",
-      "pm2_5": 27.5,
-      "pm10": 28.3
+      "time_utc": "2026-12-26T23:00:00+00:00",
+      "aqi_nowcast": 163.0,
+      "category_en": "Unhealthy",
+      "category_ur": "مضر صحت",
+      "pm2_5": 82.0,
+      "pm10": 90.8
     },
     "lahore": {
       "zone_id": "lahore",
-      "time_utc": "2026-12-26T20:00:00+00:00",
-      "aqi_nowcast": 233.0,
-      "category_en": "Very Unhealthy",
-      "category_ur": "انتہائی مضر صحت",
-      "pm2_5": 169.0,
-      "pm10": 173.7
+      "time_utc": "2026-12-26T23:00:00+00:00",
+      "aqi_nowcast": 404.0,
+      "category_en": "Hazardous",
+      "category_ur": "خطرناک",
+      "pm2_5": 279.4,
+      "pm10": 299.0
     }
   },
   "forecast": {
@@ -27,21 +27,21 @@
         {
           "horizon_hours": 24,
           "target_local_date": "2026-12-28",
-          "predicted_aqi": 130.370684970238,
+          "predicted_aqi": 130.2214542645985,
           "category_en": "Unhealthy for Sensitive Groups",
           "category_ur": "حساس افراد کے لیے مضر"
         },
         {
           "horizon_hours": 48,
           "target_local_date": "2026-12-29",
-          "predicted_aqi": 165.913007328334,
+          "predicted_aqi": 159.58897700898063,
           "category_en": "Unhealthy",
           "category_ur": "مضر صحت"
         },
         {
           "horizon_hours": 72,
           "target_local_date": "2026-12-30",
-          "predicted_aqi": 177.19626494632112,
+          "predicted_aqi": 176.59658374005156,
           "category_en": "Unhealthy",
           "category_ur": "مضر صحت"
         }
@@ -54,21 +54,21 @@
         {
           "horizon_hours": 24,
           "target_local_date": "2026-12-28",
-          "predicted_aqi": 182.9523788776996,
+          "predicted_aqi": 200.40575995910405,
           "category_en": "Unhealthy",
           "category_ur": "مضر صحت"
         },
         {
           "horizon_hours": 48,
           "target_local_date": "2026-12-29",
-          "predicted_aqi": 194.77791891941712,
+          "predicted_aqi": 194.18977038344747,
           "category_en": "Unhealthy",
           "category_ur": "مضر صحت"
         },
         {
           "horizon_hours": 72,
           "target_local_date": "2026-12-30",
-          "predicted_aqi": 195.1665106038624,
+          "predicted_aqi": 199.97416579268162,
           "category_en": "Unhealthy",
           "category_ur": "مضر صحت"
         }
@@ -80,7 +80,7 @@
       "24": {
         "zone_id": "capital",
         "horizon_hours": 24,
-        "predicted_aqi": 130.37068497023813,
+        "predicted_aqi": 130.22145426459866,
         "base_value": 128.5687387291519,
         "top_drivers": [
           {
@@ -88,35 +88,35 @@
             "feature_label_en": "PM2.5 (roll max 72h)",
             "feature_label_ur": "پی ایم 2.5 (roll max 72h)",
             "value": 142.5,
-            "shap_value": 12.595594251040847
+            "shap_value": 9.889172800296791
           },
           {
             "feature": "doy_cos",
             "feature_label_en": "doy cos",
             "feature_label_ur": "doy cos",
             "value": 0.9973286321364752,
-            "shap_value": 7.190042526854955
-          },
-          {
-            "feature": "pm2_5_roll_mean_24h",
-            "feature_label_en": "PM2.5 (roll mean 24h)",
-            "feature_label_ur": "پی ایم 2.5 (roll mean 24h)",
-            "value": 30.6125,
-            "shap_value": -5.96165533274059
+            "shap_value": 6.982739675348683
           },
           {
             "feature": "temperature_2m_roll_std_24h",
             "feature_label_en": "temperature (roll std 24h)",
             "feature_label_ur": "درجہ حرارت (roll std 24h)",
-            "value": 1.0744732447218779,
-            "shap_value": -5.179210768927681
+            "value": 1.3413977136132806,
+            "shap_value": -5.317010909974289
           },
           {
             "feature": "pm2_5_roll_max_24h",
             "feature_label_en": "PM2.5 (roll max 24h)",
             "feature_label_ur": "پی ایم 2.5 (roll max 24h)",
-            "value": 44.0,
-            "shap_value": -4.534527995903895
+            "value": 82.0,
+            "shap_value": -4.910900944200808
+          },
+          {
+            "feature": "surface_pressure",
+            "feature_label_en": "surface pressure",
+            "feature_label_ur": "surface pressure",
+            "value": 951.8,
+            "shap_value": -3.92999320875797
           }
         ],
         "n_features": 218,
@@ -127,7 +127,7 @@
       "48": {
         "zone_id": "capital",
         "horizon_hours": 48,
-        "predicted_aqi": 165.91300732833426,
+        "predicted_aqi": 159.58897700898075,
         "base_value": 128.54576235319746,
         "top_drivers": [
           {
@@ -135,46 +135,46 @@
             "feature_label_en": "PM2.5 (roll max 72h)",
             "feature_label_ur": "پی ایم 2.5 (roll max 72h)",
             "value": 142.5,
-            "shap_value": 29.231477493530562
+            "shap_value": 26.524858321657604
           },
           {
             "feature": "doy_cos",
             "feature_label_en": "doy cos",
             "feature_label_ur": "doy cos",
             "value": 0.9973286321364752,
-            "shap_value": 16.604965842233998
+            "shap_value": 16.56937127011344
           },
           {
             "feature": "pm2_5_roll_mean_72h",
             "feature_label_en": "PM2.5 (roll mean 72h)",
             "feature_label_ur": "پی ایم 2.5 (roll mean 72h)",
-            "value": 48.72361111111111,
-            "shap_value": -6.817100356045406
-          },
-          {
-            "feature": "surface_pressure",
-            "feature_label_en": "surface pressure",
-            "feature_label_ur": "surface pressure",
-            "value": 952.9,
-            "shap_value": -4.348673828361509
+            "value": 52.22361111111111,
+            "shap_value": -7.285263219539156
           },
           {
             "feature": "temperature_2m_roll_max_72h",
             "feature_label_en": "temperature (roll max 72h)",
             "feature_label_ur": "درجہ حرارت (roll max 72h)",
             "value": 18.3,
-            "shap_value": 4.0948569205300815
+            "shap_value": 4.295470395086909
+          },
+          {
+            "feature": "surface_pressure",
+            "feature_label_en": "surface pressure",
+            "feature_label_ur": "surface pressure",
+            "value": 951.8,
+            "shap_value": -4.043523651956564
           }
         ],
         "n_features": 218,
-        "briefing_en": "LightGBM predicts Islamabad's daily max AQI at 166 (Unhealthy) in 2 days, driven mainly by PM2.5 (roll max 72h) and doy cos.",
-        "briefing_ur": "لائٹ جی بی ایم کے مطابق اسلام آباد کا یومیہ زیادہ سے زیادہ AQI 2 دن میں 166 (مضر صحت) متوقع ہے، جس کی بڑی وجہ پی ایم 2.5 (roll max 72h) اور doy cos ہے۔",
+        "briefing_en": "LightGBM predicts Islamabad's daily max AQI at 160 (Unhealthy) in 2 days, driven mainly by PM2.5 (roll max 72h) and doy cos.",
+        "briefing_ur": "لائٹ جی بی ایم کے مطابق اسلام آباد کا یومیہ زیادہ سے زیادہ AQI 2 دن میں 160 (مضر صحت) متوقع ہے، جس کی بڑی وجہ پی ایم 2.5 (roll max 72h) اور doy cos ہے۔",
         "explainer_note": "Feature attribution from the gradient-boosted model (LightGBM), not SARIMAX. SARIMAX is the ladder's champion by backtest RMSE (reports/metrics/ladder.json) but is a state-space model, not a tree ensemble, and shap.TreeExplainer cannot explain it (docs/DECISIONS.md)."
       },
       "72": {
         "zone_id": "capital",
         "horizon_hours": 72,
-        "predicted_aqi": 177.19626494632104,
+        "predicted_aqi": 176.5965837400516,
         "base_value": 128.52364116097857,
         "top_drivers": [
           {
@@ -182,35 +182,35 @@
             "feature_label_en": "PM2.5 (roll max 72h)",
             "feature_label_ur": "پی ایم 2.5 (roll max 72h)",
             "value": 142.5,
-            "shap_value": 44.81877723103059
+            "shap_value": 44.79310969909272
           },
           {
             "feature": "doy_cos",
             "feature_label_en": "doy cos",
             "feature_label_ur": "doy cos",
             "value": 0.9973286321364752,
-            "shap_value": 15.013820663044264
-          },
-          {
-            "feature": "surface_pressure",
-            "feature_label_en": "surface pressure",
-            "feature_label_ur": "surface pressure",
-            "value": 952.9,
-            "shap_value": -5.052266489520078
+            "shap_value": 14.012705009859664
           },
           {
             "feature": "temperature_850hPa",
             "feature_label_en": "temperature 850hPa",
             "feature_label_ur": "temperature 850hPa",
-            "value": 5.7,
-            "shap_value": 4.919818531345817
+            "value": 5.2,
+            "shap_value": 5.067379096433525
           },
           {
-            "feature": "fc_surface_pressure_h72",
-            "feature_label_en": "fc surface pressure h72",
-            "feature_label_ur": "fc surface pressure h72",
-            "value": 958.8,
-            "shap_value": -4.270682664318816
+            "feature": "surface_pressure",
+            "feature_label_en": "surface pressure",
+            "feature_label_ur": "surface pressure",
+            "value": 951.8,
+            "shap_value": -5.018843299589966
+          },
+          {
+            "feature": "fc_dew_point_2m_h72",
+            "feature_label_en": "fc dew point 2m h72",
+            "feature_label_ur": "fc dew point 2m h72",
+            "value": -1.3,
+            "shap_value": -4.3765822345577075
           }
         ],
         "n_features": 218,
@@ -223,54 +223,54 @@
       "24": {
         "zone_id": "lahore",
         "horizon_hours": 24,
-        "predicted_aqi": 182.95237887769983,
+        "predicted_aqi": 200.4057599591042,
         "base_value": 128.5687387291519,
         "top_drivers": [
           {
             "feature": "pm2_5_roll_max_24h",
             "feature_label_en": "PM2.5 (roll max 24h)",
             "feature_label_ur": "پی ایم 2.5 (roll max 24h)",
-            "value": 169.0,
-            "shap_value": 21.37555052733272
+            "value": 282.2,
+            "shap_value": 24.77766385959771
           },
           {
             "feature": "pm2_5_roll_max_72h",
             "feature_label_en": "PM2.5 (roll max 72h)",
             "feature_label_ur": "پی ایم 2.5 (roll max 72h)",
             "value": 371.6,
-            "shap_value": 17.70805049389683
+            "shap_value": 22.733222269788897
           },
           {
             "feature": "pm2_5_roll_max_6h",
             "feature_label_en": "PM2.5 (roll max 6h)",
             "feature_label_ur": "پی ایم 2.5 (roll max 6h)",
-            "value": 169.0,
-            "shap_value": 11.044936923797838
-          },
-          {
-            "feature": "pm10_roll_max_24h",
-            "feature_label_en": "PM10 (roll max 24h)",
-            "feature_label_ur": "پی ایم 10 (roll max 24h)",
-            "value": 173.7,
-            "shap_value": -7.609408804927305
+            "value": 282.2,
+            "shap_value": 15.580618236455416
           },
           {
             "feature": "pm2_5_roll_mean_24h",
             "feature_label_en": "PM2.5 (roll mean 24h)",
             "feature_label_ur": "پی ایم 2.5 (roll mean 24h)",
-            "value": 87.375,
-            "shap_value": 6.569748997130511
+            "value": 158.07916666666668,
+            "shap_value": 9.423421757840108
+          },
+          {
+            "feature": "doy_cos",
+            "feature_label_en": "doy cos",
+            "feature_label_ur": "doy cos",
+            "value": 0.9973286321364752,
+            "shap_value": 4.905410757126902
           }
         ],
         "n_features": 218,
-        "briefing_en": "LightGBM predicts Lahore's daily max AQI at 183 (Unhealthy) in 1 day, driven mainly by PM2.5 (roll max 24h) and PM2.5 (roll max 72h).",
-        "briefing_ur": "لائٹ جی بی ایم کے مطابق لاہور کا یومیہ زیادہ سے زیادہ AQI 1 دن میں 183 (مضر صحت) متوقع ہے، جس کی بڑی وجہ پی ایم 2.5 (roll max 24h) اور پی ایم 2.5 (roll max 72h) ہے۔",
+        "briefing_en": "LightGBM predicts Lahore's daily max AQI at 200 (Unhealthy) in 1 day, driven mainly by PM2.5 (roll max 24h) and PM2.5 (roll max 72h).",
+        "briefing_ur": "لائٹ جی بی ایم کے مطابق لاہور کا یومیہ زیادہ سے زیادہ AQI 1 دن میں 200 (مضر صحت) متوقع ہے، جس کی بڑی وجہ پی ایم 2.5 (roll max 24h) اور پی ایم 2.5 (roll max 72h) ہے۔",
         "explainer_note": "Feature attribution from the gradient-boosted model (LightGBM), not SARIMAX. SARIMAX is the ladder's champion by backtest RMSE (reports/metrics/ladder.json) but is a state-space model, not a tree ensemble, and shap.TreeExplainer cannot explain it (docs/DECISIONS.md)."
       },
       "48": {
         "zone_id": "lahore",
         "horizon_hours": 48,
-        "predicted_aqi": 194.77791891941706,
+        "predicted_aqi": 194.1897703834473,
         "base_value": 128.54576235319746,
         "top_drivers": [
           {
@@ -278,46 +278,46 @@
             "feature_label_en": "PM2.5 (roll max 72h)",
             "feature_label_ur": "پی ایم 2.5 (roll max 72h)",
             "value": 371.6,
-            "shap_value": 38.26397710747044
+            "shap_value": 37.43821452427608
           },
           {
             "feature": "pm2_5_roll_max_24h",
             "feature_label_en": "PM2.5 (roll max 24h)",
             "feature_label_ur": "پی ایم 2.5 (roll max 24h)",
-            "value": 169.0,
-            "shap_value": 9.423833722293802
+            "value": 282.2,
+            "shap_value": 6.933197580400532
           },
           {
             "feature": "surface_pressure",
             "feature_label_en": "surface pressure",
             "feature_label_ur": "surface pressure",
-            "value": 991.4,
-            "shap_value": 5.099963413815697
-          },
-          {
-            "feature": "temperature_2m_roll_mean_24h",
-            "feature_label_en": "temperature (roll mean 24h)",
-            "feature_label_ur": "درجہ حرارت (roll mean 24h)",
-            "value": 14.779166666666667,
-            "shap_value": -5.012804541296522
+            "value": 990.5,
+            "shap_value": 5.357796148620601
           },
           {
             "feature": "doy_cos",
             "feature_label_en": "doy cos",
             "feature_label_ur": "doy cos",
             "value": 0.9973286321364752,
-            "shap_value": 4.770185858861037
+            "shap_value": 5.053474041736526
+          },
+          {
+            "feature": "temperature_2m_roll_mean_24h",
+            "feature_label_en": "temperature (roll mean 24h)",
+            "feature_label_ur": "درجہ حرارت (roll mean 24h)",
+            "value": 14.158333333333333,
+            "shap_value": -4.769883503066953
           }
         ],
         "n_features": 218,
-        "briefing_en": "LightGBM predicts Lahore's daily max AQI at 195 (Unhealthy) in 2 days, driven mainly by PM2.5 (roll max 72h) and PM2.5 (roll max 24h).",
-        "briefing_ur": "لائٹ جی بی ایم کے مطابق لاہور کا یومیہ زیادہ سے زیادہ AQI 2 دن میں 195 (مضر صحت) متوقع ہے، جس کی بڑی وجہ پی ایم 2.5 (roll max 72h) اور پی ایم 2.5 (roll max 24h) ہے۔",
+        "briefing_en": "LightGBM predicts Lahore's daily max AQI at 194 (Unhealthy) in 2 days, driven mainly by PM2.5 (roll max 72h) and PM2.5 (roll max 24h).",
+        "briefing_ur": "لائٹ جی بی ایم کے مطابق لاہور کا یومیہ زیادہ سے زیادہ AQI 2 دن میں 194 (مضر صحت) متوقع ہے، جس کی بڑی وجہ پی ایم 2.5 (roll max 72h) اور پی ایم 2.5 (roll max 24h) ہے۔",
         "explainer_note": "Feature attribution from the gradient-boosted model (LightGBM), not SARIMAX. SARIMAX is the ladder's champion by backtest RMSE (reports/metrics/ladder.json) but is a state-space model, not a tree ensemble, and shap.TreeExplainer cannot explain it (docs/DECISIONS.md)."
       },
       "72": {
         "zone_id": "lahore",
         "horizon_hours": 72,
-        "predicted_aqi": 195.16651060386238,
+        "predicted_aqi": 199.97416579268162,
         "base_value": 128.52364116097857,
         "top_drivers": [
           {
@@ -325,40 +325,40 @@
             "feature_label_en": "PM2.5 (roll max 72h)",
             "feature_label_ur": "پی ایم 2.5 (roll max 72h)",
             "value": 371.6,
-            "shap_value": 45.9584808973205
+            "shap_value": 46.34921685332845
           },
           {
             "feature": "doy_cos",
             "feature_label_en": "doy cos",
             "feature_label_ur": "doy cos",
             "value": 0.9973286321364752,
-            "shap_value": 11.479967369901702
+            "shap_value": 11.708586287696859
           },
           {
             "feature": "fc_surface_pressure_h72",
             "feature_label_en": "fc surface pressure h72",
             "feature_label_ur": "fc surface pressure h72",
-            "value": 998.9,
-            "shap_value": 5.152080095568102
+            "value": 997.6,
+            "shap_value": 4.98448324952858
           },
           {
-            "feature": "month_cos",
-            "feature_label_en": "month cos",
-            "feature_label_ur": "month cos",
-            "value": 1.0,
-            "shap_value": 4.319067808950707
+            "feature": "temperature_850hPa",
+            "feature_label_en": "temperature 850hPa",
+            "feature_label_ur": "temperature 850hPa",
+            "value": 6.6,
+            "shap_value": 4.681978314272648
           },
           {
             "feature": "surface_pressure",
             "feature_label_en": "surface pressure",
             "feature_label_ur": "surface pressure",
-            "value": 991.4,
-            "shap_value": 4.236151969266891
+            "value": 990.5,
+            "shap_value": 4.5755146225417755
           }
         ],
         "n_features": 218,
-        "briefing_en": "LightGBM predicts Lahore's daily max AQI at 195 (Unhealthy) in 3 days, driven mainly by PM2.5 (roll max 72h) and doy cos.",
-        "briefing_ur": "لائٹ جی بی ایم کے مطابق لاہور کا یومیہ زیادہ سے زیادہ AQI 3 دن میں 195 (مضر صحت) متوقع ہے، جس کی بڑی وجہ پی ایم 2.5 (roll max 72h) اور doy cos ہے۔",
+        "briefing_en": "LightGBM predicts Lahore's daily max AQI at 200 (Unhealthy) in 3 days, driven mainly by PM2.5 (roll max 72h) and doy cos.",
+        "briefing_ur": "لائٹ جی بی ایم کے مطابق لاہور کا یومیہ زیادہ سے زیادہ AQI 3 دن میں 200 (مضر صحت) متوقع ہے، جس کی بڑی وجہ پی ایم 2.5 (roll max 72h) اور doy cos ہے۔",
         "explainer_note": "Feature attribution from the gradient-boosted model (LightGBM), not SARIMAX. SARIMAX is the ladder's champion by backtest RMSE (reports/metrics/ladder.json) but is a state-space model, not a tree ensemble, and shap.TreeExplainer cannot explain it (docs/DECISIONS.md)."
       }
     }
@@ -388,8 +388,8 @@
   },
   "ledger": {
     "start": "2026-08-31T14:10:50+00:00",
-    "end": "2026-12-26T16:16:32+00:00",
-    "row_count": 918
+    "end": "2026-12-26T20:48:04+00:00",
+    "row_count": 920
   },
   "health_guidance": {
     "Good": {
